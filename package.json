@@ -1,0 +1,17 @@
+{
+    "name": "glitch-discord-bot",
+    "version": "0.0.0",
+    "description": "discord bot sample on Glitch",
+    "main": "main.js",
+    "dependencies": {
+        "discord.js": "^13.14.0",
+        "request": "^2.88.2"
+    },
+    "scripts": {
+        "start": "node main.js",
+        "test": "node main.js"
+    },
+    "engines": {
+        "node": "16.14.2"
+    }
+}
